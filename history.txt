@@ -85,3 +85,4 @@
 2025-08-31 08:18:24 add changelog
 2025-11-15 19:32:54 enhance logging
 2025-07-18 18:41:56 update metadata
+2025-05-28 21:56:49 update configs
